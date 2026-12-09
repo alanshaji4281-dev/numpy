@@ -1,0 +1,31 @@
+Student_ID,Name,Age,Gender,Course,Attendance_Percentage,Exam_Score,City
+101,Anu,20,Female,Python,85.0,90.0,Kochi
+102,Rahul,21,Male,Java,78.0,82.0,Kozhikode
+103,Meera,20,Female,Python,92.0,95.0,Trivandrum
+104,Arjun,22,Male,Data Science,65.0,70.0,Thrissur
+105,Diya,19,Female,Python,,88.0,Kochi
+106,Nikhil,21,Male,Java,74.0,,Kannur
+107,Sara,,Female,Data Science,89.0,91.0,Kollam
+108,Vishnu,23,Male,Python,56.0,62.0,
+109,Anjali,20,Female,Java,95.0,97.0,Kochi
+110,Fahad,22,Male,Data Science,68.0,73.0,Malappuram
+111,Kiran,21,Male,Python,81.0,84.0,Palakkad
+112,Lakshmi,20,Female,Java,87.0,89.0,Alappuzha
+113,Riya,19,Female,Data Science,,79.0,Kozhikode
+114,Akhil,22,Male,Python,72.0,75.0,Kottayam
+115,Neha,21,Female,Java,90.0,,Kannur
+116,Joel,23,Male,Data Science,61.0,66.0,Kochi
+117,Amal,20,Male,Python,77.0,80.0,
+118,Devika,22,Female,Java,93.0,96.0,Thrissur
+119,Sanjay,21,Male,Data Science,69.0,72.0,Kollam
+120,Maya,20,Female,Python,86.0,90.0,Trivandrum
+121,Anu,20,Female,Python,85.0,90.0,Kochi
+102,Rahul,21,Male,Java,78.0,82.0,Kozhikode
+109,Anjali,20,Female,Java,95.0,97.0,Kochi
+124,Sree,21,female,python,88.0,92.0,kochi
+125,Manu,24,Male,Java,105.0,80.0,Kozhikode
+126,Isha,20,Female,Data Science,-5.0,75.0,Kollam
+127,Rohan,twenty,Male,Python,79.0,83.0,Kannur
+128,Niya,19,Female,Java,91.0,94.0,Trivandrum
+129,Abhi,22,Male,Data Science,66.0,,Palakkad
+130,Tina,21,Female,Python,84.0,87.0,Alappuzha
